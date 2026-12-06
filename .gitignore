@@ -7,6 +7,7 @@
 !/examples/
 /examples/*
 !/examples/toy.py
+!/examples/schematic.py
 !/docs/
 /docs/*
-!/docs/toy.png
+!/docs/*.png
