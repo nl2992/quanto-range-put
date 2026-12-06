@@ -4,10 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "quanto-range-put"
-version = "0.1.0"
+version = "0.1.1"
 description = "Monte Carlo pricer for a USD quanto equity put with a quarterly SOFR range barrier (Hull-White rates)."
+readme = "README.md"
 authors = [{ name = "Nigel Li" }]
 requires-python = ">=3.10"
+urls = { Source = "https://github.com/nl2992/quanto-range-put" }
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 keywords = ["quanto", "hull-white", "monte-carlo", "range-barrier", "derivatives-pricing"]
 classifiers = [

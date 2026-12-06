@@ -4,3 +4,9 @@
 !/pricing.py
 !/quoting.py
 !/README.md
+!/examples/
+/examples/*
+!/examples/toy.py
+!/docs/
+/docs/*
+!/docs/toy.png
